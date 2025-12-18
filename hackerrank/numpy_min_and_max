@@ -1,0 +1,9 @@
+import numpy
+
+n, m = map(int, input().split())
+array = numpy.array([list(map(int, input().split())) for _ in range(n)])
+
+min_axis1 = numpy.min(array, axis=1)
+max_result = numpy.max(min_axis1)
+
+print(max_result)
